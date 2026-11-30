@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Chrono</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_clock">Clock</string>
+    <string name="nav_alarm">Alarm</string>
+    <string name="nav_stopwatch">Stopwatch</string>
+    <string name="nav_timer">Timer</string>
+
+    <!-- Clock & World Clock -->
+    <string name="clock_title">Clock</string>
+    <string name="world_clock_section">World Clock</string>
+    <string name="add_city">Add City</string>
+    <string name="search_cities_hint">Search city, country, or timezone</string>
+    <string name="no_cities_title">No world clocks added</string>
+    <string name="no_cities_subtitle">Track local times across global cities and time zones.</string>
+    <string name="format_24h">24H</string>
+    <string name="format_12h">12H</string>
+    <string name="local_time_label">Local Time</string>
+
+    <!-- Alarm -->
+    <string name="alarm_title">Alarm</string>
+    <string name="add_alarm">Add Alarm</string>
+    <string name="edit_alarm">Edit Alarm</string>
+    <string name="no_alarms_title">No alarms set</string>
+    <string name="no_alarms_subtitle">Tap + to schedule a wake-up alarm or daily reminder.</string>
+    <string name="all_alarms_off">All alarms are off</string>
+    <string name="alarm_label_hint">Alarm label (e.g. Morning Run)</string>
+    <string name="alarm_sound">Alarm Sound</string>
+    <string name="vibrate">Vibrate</string>
+    <string name="snooze_duration">Snooze Duration</string>
+    <string name="repeat_days">Repeat</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="snooze">Snooze</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="alarm_ringing">Alarm Ringing</string>
+
+    <!-- Stopwatch -->
+    <string name="stopwatch_title">Stopwatch</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="reset">Reset</string>
+    <string name="lap">Lap</string>
+    <string name="lap_header_number">Lap</string>
+    <string name="lap_header_split">Lap Time</string>
+    <string name="lap_header_total">Total</string>
+    <string name="fastest_lap">Fastest</string>
+    <string name="slowest_lap">Slowest</string>
+
+    <!-- Timer -->
+    <string name="timer_title">Timer</string>
+    <string name="add_timer">New Timer</string>
+    <string name="quick_presets">Quick Presets</string>
+    <string name="no_timers_title">No active timers</string>
+    <string name="no_timers_subtitle">Choose a quick preset above or create a custom countdown.</string>
+    <string name="timer_label_hint">Timer name (e.g. Pasta, Focus)</string>
+    <string name="timer_finished">Time\'s Up</string>
+    <string name="add_one_minute">+1m</string>
+    <string name="stop_timer">Stop</string>
+
+    <!-- Settings & Permissions -->
+    <string name="settings_title">Clock Settings</string>
+    <string name="use_24_hour_format">24-hour format</string>
+    <string name="show_seconds">Show seconds on digital readout</string>
+    <string name="theme_mode">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="notification_permission_banner">Allow notifications so alarms and timers alert you reliably.</string>
+    <string name="enable">Enable</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_alarms_name">Alarms</string>
+    <string name="channel_alarms_desc">Ringing alarms and snooze controls</string>
+    <string name="channel_timers_name">Timers</string>
+    <string name="channel_timers_desc">Running and completed countdown timers</string>
+</resources>
